@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-02T00:00:00Z",
+  "as_of_utc": "2026-12-03T00:00:00Z",
   "canary_members": [
     "OLLI",
     "MAS",
@@ -27,88 +27,88 @@
     "BBWI"
   ],
   "CanaryEW": {
-    "1D": -0.01932200180723309,
-    "3M": 0.046053580628537816,
-    "YTD": 0.02763359804827048,
-    "12M": 0.04524715376095667
+    "1D": -0.02182581893653679,
+    "3M": 0.012865618232399623,
+    "YTD": 0.005807797860673869,
+    "12M": -0.006659755256613664
   },
   "CanaryMC": {
-    "1D": -0.0026760466278814565,
-    "3M": 0.10772150618232024,
-    "YTD": 0.20013473413103733,
-    "12M": 0.21752041216109963
+    "1D": -0.0004324804003628113,
+    "3M": 0.09746742514210838,
+    "YTD": 0.19970228301228166,
+    "12M": 0.1998967687813269
   },
   "leaders_laggards": {
     "1D": {
       "best": {
-        "ticker": "TGT",
-        "return": 0.02907517376828128
+        "ticker": "FIVE",
+        "return": 0.03237482819505666
       },
       "worst": {
-        "ticker": "M",
-        "return": -0.15375307779326697
+        "ticker": "BBW",
+        "return": -0.33742559441975617
       },
       "top_contributor_mc": {
-        "ticker": "TGT",
-        "contribution": 0.004665573822427956
+        "ticker": "LOW",
+        "contribution": 0.0018319576191306542
       },
       "bottom_contributor_mc": {
-        "ticker": "WSM",
-        "contribution": -0.001756530869140921
+        "ticker": "EBAY",
+        "contribution": -0.0014456204686740272
       }
     },
     "3M": {
       "best": {
-        "ticker": "ANF",
-        "return": 0.36976568264981924
+        "ticker": "OLLI",
+        "return": 0.2659790721231934
       },
       "worst": {
-        "ticker": "FIVE",
-        "return": -0.14735892321209687
+        "ticker": "BBW",
+        "return": -0.3767958741421955
       },
       "top_contributor_mc": {
         "ticker": "LOW",
-        "contribution": 0.05133703479246543
+        "contribution": 0.0502271280779605
       },
       "bottom_contributor_mc": {
         "ticker": "WSM",
-        "contribution": -0.005977877901502889
+        "contribution": -0.005969811350846801
       }
     },
     "YTD": {
       "best": {
         "ticker": "TGT",
-        "return": 0.8146425795647654
+        "return": 0.8114509316254999
       },
       "worst": {
         "ticker": "BBW",
-        "return": -0.5459383002259923
+        "return": -0.6991503391754819
       },
       "top_contributor_mc": {
         "ticker": "TGT",
-        "contribution": 0.1307223517954998
+        "contribution": 0.13021020114785384
       },
       "bottom_contributor_mc": {
         "ticker": "LEN",
-        "contribution": -0.008320268833596909
+        "contribution": -0.008539175707835682
       }
     },
     "12M": {
       "best": {
         "ticker": "TGT",
-        "return": 1.0160245272985224
+        "return": 1.0025181132662975
       },
       "worst": {
-        "ticker": "BLDR",
-        "return": -0.47582516394861263
+        "ticker": "BBW",
+        "return": -0.6802817307465797
       },
       "top_contributor_mc": {
         "ticker": "TGT",
-        "contribution": 0.16303728656232688
+        "contribution": 0.16086996772716425
       },
       "bottom_contributor_mc": {
         "ticker": "LEN",
-        "contribution": -0.014121122681315101
+        "contribution": -0.01489774428341831
       }
     }
   }
